@@ -5,4 +5,4 @@ Welcome to the RPGenerator wiki!
 
 [View our presentation here](https://prezi.com/view/zo1oOAHFJhizvXGA3POJ/)
 
-![RPGenerator Poster](Poster.png)
+![RPGenerator Poster](Poster.PNG)
