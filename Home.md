@@ -8,3 +8,5 @@ Welcome to the RPGenerator wiki!
 ![RPGenerator Poster](Poster.PNG)
 
 ![RPGenerator Friends](posterpresentation.png)
+
+*From left to right: Thomas, Bianca, Shally, Andrew*
